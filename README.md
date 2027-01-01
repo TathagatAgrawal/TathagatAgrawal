@@ -2,7 +2,7 @@
 
 **Applied ML scientist building LLM, retrieval and ranking systems, and measuring them honestly.**
 
-I take machine learning from research paper to working product: fine-tuning and evaluating LLMs, retrieval-augmented generation, agentic tool calling, learning-to-rank and NER. I'm currently an Applied Scientist at Neural Nurture in Indore, India, and have three peer-reviewed papers.
+I take machine learning from research paper to working product: fine-tuning and evaluating LLMs, retrieval-augmented generation, agentic tool calling, learning-to-rank and NER.
 
 **Open to AI engineer roles and freelance projects.**
 
